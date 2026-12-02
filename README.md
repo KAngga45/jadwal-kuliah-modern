@@ -31,3 +31,5 @@ Node.js dipasang untuk pengguna Windows saat penyiapan. Jika `node` atau `npm` b
 - Endpoint administrasi dibatasi untuk akun admin. Data mahasiswa dibatasi ke akun yang sedang masuk; pengambilan KRS divalidasi lagi oleh backend.
 - Data tetap berada di database MySQL XAMPP (`C:\xampp\mysql\data`); ekspor/cadangkan database sebelum mengelola data produksi.
 - Server hanya listen di `127.0.0.1` dan konfigurasi sesi bawaan ditujukan untuk pemakaian lokal, bukan deployment publik.
+
+c
